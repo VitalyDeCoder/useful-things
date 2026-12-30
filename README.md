@@ -15,7 +15,11 @@ Small free helpers for Windows 10 and 11 (64-bit). Pick one and press **Download
 
 ![Ten styles of the clock](SpiralClock/docs/preview.png)
 
-<!-- РОЛИК СЮДА: выделить эту строку и перетащить на неё spiral-clock-5-eras-github.mp4 -->
+
+
+https://github.com/user-attachments/assets/756312b3-e45a-42bb-bd9d-687aa2c47ae3
+
+
 
 A round 24-hour desktop clock. The numbers run along a spiral, and the hour hand gets shorter through the day. Ten eras, from Roman marble to a galaxy. No installation.
 
