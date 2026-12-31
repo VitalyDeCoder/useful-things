@@ -6,7 +6,6 @@ Small free helpers for Windows 10 and 11 (64-bit). Pick one and press **Download
 
 - [Spiral Clock · Спиральные часы](#spiral-clock--спиральные-часы)
 - [Rec Button · Кнопка записи](#rec-button--кнопка-записи)
-- [Clean Desktop · Чистый стол](#clean-desktop--чистый-стол)
 - [After downloading · После скачивания](#after-downloading--после-скачивания)
 
 ---
@@ -42,20 +41,6 @@ A small button that stays on top of all windows, records the screen with sound a
 [![Download · Скачать](docs/download.svg)](downloads/RecButton.zip?raw=true)
 
 [Instructions · Инструкция](RecButton/README.md)
-
----
-
-## Clean Desktop · Чистый стол
-
-![Desktop 1 with icons, desktop 2 without](CleanDesktop/docs/preview.svg)
-
-Makes the second Windows desktop really clean: switch to it and the icons disappear, switch back and they return. Your files are not touched. No installation.
-
-Делает второй рабочий стол Windows по-настоящему чистым: переключились на него — значки исчезли, вернулись — снова на месте. Файлы не трогает. Без установки.
-
-[![Download · Скачать](docs/download.svg)](downloads/CleanDesktop.zip?raw=true)
-
-[Instructions · Инструкция](CleanDesktop/README.md)
 
 ---
 
